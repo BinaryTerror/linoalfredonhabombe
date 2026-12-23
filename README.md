@@ -8,7 +8,7 @@ Abra `dist/index.html` directamente no navegador, ou execute `python -m http.ser
 
 ## Cloudflare Pages
 
-Em **Workers & Pages**, crie um projecto **Pages** com integração Git e seleccione o repositório `BinaryTerror/linoalfredo`. Use estes valores na configuração:
+Em **Workers & Pages**, crie um projecto **Pages** com integração Git e seleccione o repositório `BinaryTerror/linoalfredonhabombe`. Use estes valores na configuração:
 
 | Opção | Valor |
 | --- | --- |
